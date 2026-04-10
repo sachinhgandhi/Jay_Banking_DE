@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: raw
+    database: banking_de
+    schema: raw
+    tables:
+      - name: customers
+        description: "This table contains customer information such as name, age, and contact details."
+      - name: accounts
+        description: "This table contains account information including account type, balance, and customer ID."
+      - name: transactions
+        description: "This table contains transaction details such as amount, date, and account ID."
